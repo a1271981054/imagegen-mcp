@@ -1,0 +1,13 @@
+- insert:
+    - id: imagegen-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: imagegen
+        transport: stdio
+        command: /opt/homebrew/opt/node@22/bin/node
+        args:
+          - /Users/zlearn/Documents/ChatGPT/AI自媒体/mcp-imagegen/src/index.js
+        cwd: /Users/zlearn/Documents/ChatGPT/AI自媒体/mcp-imagegen
+        toolCallTimeoutMs: 600000
+        startupTimeoutMs: 30000
+        failOnStartupError: true

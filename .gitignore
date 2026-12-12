@@ -1,0 +1,25 @@
+# Generated images, test outputs, and asset exports
+output/
+assets_for_tripo/
+design/
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Credentials, cookies, browser profiles, and runtime state
+.env
+.env.*
+*.pem
+*.key
+*cookie*
+*secret*
+chrome-profile/
+obscura-profile/
+downloads/
+logs/
+state/
+
+# OS & dependencies
+.DS_Store
+node_modules/

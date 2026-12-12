@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "本地生图（即梦 / MiniMax / Nano Banana）",
+    "description": "用本机 Chrome 驱动你自己已登录的网页账号生图，不需要 API key；生成结果自动下载到 ~/.imagegen-mcp/images。",
+    "detail": "docs/DETAIL.md"
+  }
+}

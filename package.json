@@ -1,0 +1,19 @@
+{
+  "name": "imagegen-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local MCP server that drives 即梦 / MiniMax / Nano Banana web apps through Obscura (CDP) so agents can generate images with their own logged-in accounts.",
+  "bin": {
+    "imagegen-mcp": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "login": "node src/cli.js login",
+    "recon": "node src/cli.js recon",
+    "doctor": "node src/cli.js doctor"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

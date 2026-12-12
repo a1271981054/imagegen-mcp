@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Local image generation (Jimeng / MiniMax / Nano Banana)",
+    "description": "Generates images through your own logged-in web accounts using local Chrome, with no API key; files land in ~/.imagegen-mcp/images.",
+    "detail": "docs/DETAIL.md"
+  }
+}
